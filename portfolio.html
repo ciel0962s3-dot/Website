@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>PORTFOLIO</title>
+        <!-- アドビフォント・ABすずめ -->
+        <script>
+            (function (d) {
+                var config = {
+                        kitId: "bem8rwm",
+                        scriptTimeout: 3000,
+                        async: true,
+                    },
+                    h = d.documentElement,
+                    t = setTimeout(function () {
+                        h.className =
+                            h.className.replace(/\bwf-loading\b/g, "") +
+                            " wf-inactive";
+                    }, config.scriptTimeout),
+                    tk = d.createElement("script"),
+                    f = false,
+                    s = d.getElementsByTagName("script")[0],
+                    a;
+                h.className += " wf-loading";
+                tk.src = "https://use.typekit.net/" + config.kitId + ".js";
+                tk.async = true;
+                tk.onload = tk.onreadystatechange = function () {
+                    a = this.readyState;
+                    if (f || (a && a != "complete" && a != "loaded")) return;
+                    f = true;
+                    clearTimeout(t);
+                    try {
+                        Typekit.load(config);
+                    } catch (e) {}
+                };
+                s.parentNode.insertBefore(tk, s);
+            })(document);
+        </script>
+        <link rel="stylesheet" href="css/stlye.css" />
+        <script src="js/script.js" defer></script>
+    </head>
+
+    <body>
+        <!-- 共通のサイド飾り -->
+        <div class="profile-side">
+            <span class="side-dot"></span>
+            <span class="side-small-dot"></span>
+            <div class="side-line">
+                <span class="side-text">Web & Graphic Design</span>
+            </div>
+        </div>
+        <div class="pc-main-visual">
+            <!-- PCヘッター -->
+            <header class="pc-header">
+                <h1><a href="index.html">PORTFOLIO</a></h1>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Top</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="works.html">Works</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <!-- SPヘッダー -->
+            <header class="sp-header">
+                <h1><a href="index.html">PORTFOLIO</a></h1>
+
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <nav class="sp-nav">
+                    <ul>
+                        <li><a href="index.html">TOP</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="works.html">WORKS</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <!-- ヒーロー画像 -->
+            <section class="hero">
+                <img src="img/1top-hero.jpg" alt="ヒーロー画像" />
+                <p>PORTFOLIO</p>
+            </section>
+        </div>
+
+        <main class="works-website-content">
+            <!-- cafesite -->
+            <section class="works-website-section">
+                <div class="works-website-flex">
+                    <div class="works-website-item">
+                        <img
+                            class="works-website-img cafesite-top"
+                            src="img/1top-portfolio.jpg"
+                            alt="ポートフォリオ"
+                        />
+                    </div>
+                    <div class="works-website-item">
+                        <p class="website-name">
+                            ポートフォリオ
+                            <span>Designe / Cording</span>
+                        </p>
+                        <div class="works-website-list">
+                            <h3>概要</h3>
+                            <p>
+                                転職活動用のポートフォリオを作成しました。
+                            </p>
+                            <h3>目的</h3>
+                            <p>採用担当者に見てもらうため</p>
+                            <h3>制作時期</h3>
+                            <p>2026.12</p>
+                            <h3>制作期間</h3>
+                            <p>3週間（デザイン 7日 / コーディング 14日）</p>
+                            <h3>対応範囲</h3>
+                            <p>企画 / 構成 / デザイン / コーディング</p>
+                            <h3>使用ツール</h3>
+                            <p>HTML / CSS</p>
+                            <h3>コンセプト</h3>
+                            <p>
+                                シンプルで落ち着いた雰囲気をベースに、余白を活かした見やすいレイアウトに仕上げました。
+                                モノトーンを基調とした配色で、上品で洗練された印象を表現しています。
+                                また、文字の大きさや配置にメリハリをつけ、作品やプロフィールが見やすく伝わるデザインを目指しました。
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="works-website-item">
+                        <img
+                            class="works-website-img cafesite-full"
+                            src="img/3works-2portfolio.png"
+                            alt="ポートフォリオ"
+                        />
+                    </div>
+                </div>
+                <div class="works-back">
+                    <a href="works.html"
+                        ><img src="/img/1x/return-btn.png" alt="戻るボタン"
+                    /></a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="inner-footer">
+                <p>PORTFOLIO</p>
+                <p><small>&copy;2026 PORTFOLIO</small></p>
+            </div>
+        </footer>
+    </body>
+</html>

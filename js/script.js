@@ -15,3 +15,16 @@ ham.addEventListener('click', () => {
     ham.classList.toggle('active');
     menu.classList.toggle('open');
 });
+
+const side = document.querySelector('.profile-side');
+const hero = document.querySelector('.hero');
+
+window.addEventListener('scroll', () => {
+    const heroRect = hero.getBoundingClientRect();
+
+    if (heroRect.top < window.innerHeight && heroRect.bottom > 0) {
+        side.classList.add('white');
+    } else {
+        side.classList.remove('white');
+    }
+});

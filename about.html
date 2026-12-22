@@ -4,11 +4,52 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>PORTFOLIO</title>
+        <!-- アドビフォント・ABすずめ -->
+        <script>
+            (function (d) {
+                var config = {
+                        kitId: "bem8rwm",
+                        scriptTimeout: 3000,
+                        async: true,
+                    },
+                    h = d.documentElement,
+                    t = setTimeout(function () {
+                        h.className =
+                            h.className.replace(/\bwf-loading\b/g, "") +
+                            " wf-inactive";
+                    }, config.scriptTimeout),
+                    tk = d.createElement("script"),
+                    f = false,
+                    s = d.getElementsByTagName("script")[0],
+                    a;
+                h.className += " wf-loading";
+                tk.src = "https://use.typekit.net/" + config.kitId + ".js";
+                tk.async = true;
+                tk.onload = tk.onreadystatechange = function () {
+                    a = this.readyState;
+                    if (f || (a && a != "complete" && a != "loaded")) return;
+                    f = true;
+                    clearTimeout(t);
+                    try {
+                        Typekit.load(config);
+                    } catch (e) {}
+                };
+                s.parentNode.insertBefore(tk, s);
+            })(document);
+        </script>
         <link rel="stylesheet" href="css/stlye.css" />
         <script src="js/script.js" defer></script>
     </head>
 
     <body>
+        <!-- 共通のサイド飾り -->
+        <div class="profile-side">
+            <span class="side-dot"></span>
+            <span class="side-small-dot"></span>
+            <div class="side-line">
+                <span class="side-text">Web & Graphic Design</span>
+            </div>
+        </div>
         <div class="pc-main-visual">
             <!-- PCヘッター -->
             <header class="pc-header">
@@ -29,21 +70,20 @@
                 <div class="hamburger">
                     <span></span>
                     <span></span>
-                    <span></span>
                 </div>
 
                 <nav class="sp-nav">
                     <ul>
-                        <li><a href="index.html">Top</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="works.html">Works</a></li>
+                        <li><a href="index.html">TOP</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="works.html">WORKS</a></li>
                     </ul>
                 </nav>
             </header>
 
             <!-- ヒーロー画像 -->
             <section class="hero">
-                <img src="img/top-hero.png" alt="山の画像" />
+                <img src="img/1top-hero.jpg" alt="ヒーロー画像" />
                 <p>PORTFOLIO</p>
             </section>
         </div>
@@ -51,44 +91,49 @@
         <main class="main-content">
             <!-- About -->
             <section class="about-section">
-                <h2 class="section-title">
+                <h2>
                     About
-                    <span>私について</span>
+                    <span class="small-font">私について</span>
                 </h2>
 
-                <img
-                    class="profile-img"
-                    src="img/about-profile.png"
-                    alt="プロフィール写真"
-                />
-
-                <p class="profile-name">佐藤 夏実 <span>Sato Natsumi</span></p>
-
-                <div class="profile-text">
-                    <p>
-                        1999年生まれ。北海道札幌市出身。<br />
-                        調剤薬局事務や図書館で従事していました。<br />
-                        Webデザイナーを志望し、Web業界へ転職活動中です。
-                    </p>
-
-                    <p>
-                        前職で広報物制作を行う中で<br />
-                        もっとデザインについて学びたいと思い、<br />
-                        Webデザインの仕事に興味を持つようになりました。
-                    </p>
-
-                    <p>
-                        見る人にとってわかりやすく、<br />
-                        必要な情報が伝わることを大切にしています。
-                    </p>
+                <div class="about-profile-flex">
+                    <div class="about-profile-item">
+                        <img
+                            class="about-profile-img"
+                            src="img/2about-profile-new.jpg"
+                            alt="プロフィール写真"
+                        />
+                    </div>
+                    <div class="about-profile-item">
+                        <p class="about-profile-name">
+                            佐藤 夏実
+                            <span class="satonatsumi">Sato Natsumi</span>
+                        </p>
+                        <div class="about-profile-text">
+                            <p>
+                                1999年生まれ。北海道札幌市出身。<br />
+                                調剤薬局事務や図書館で従事していました。<br />
+                                Webデザイナーを志望し、Web業界へ転職活動中です。
+                            </p>
+                            <p>
+                                前職で広報物制作を行う中で<br />
+                                もっとデザインについて学びたいと思い、<br />
+                                Webデザインの仕事に興味を持つようになりました。
+                            </p>
+                            <p>
+                                見る人にとってわかりやすく、<br />
+                                必要な情報が伝わることを大切にしています。
+                            </p>
+                        </div>
+                    </div>
                 </div>
             </section>
 
             <!-- Skill -->
             <section class="skill-section">
-                <h2 class="section-title">
+                <h2>
                     SKILL
-                    <span>スキル</span>
+                    <span class="small-font">スキル</span>
                 </h2>
 
                 <div class="skill-list">
@@ -114,13 +159,14 @@
                         <p class="skill-tool">HTML / CSS</p>
                     </div>
                 </div>
+                <a href="about.html"><img src="/img/1x/return-btn.png" alt="return-btn"></a>
             </section>
         </main>
 
         <footer>
             <div class="inner-footer">
                 <p>PORTFOLIO</p>
-                <p>© 2026 PORTFOLIO</p>
+                <p><small>&copy;2026 PORTFOLIO</small></p>
             </div>
         </footer>
     </body>

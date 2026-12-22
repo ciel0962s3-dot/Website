@@ -4,11 +4,52 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>PORTFOLIO</title>
-        <link rel="stylesheet" href="css/stlye.css">
+        <!-- アドビフォント・ABすずめ -->
+        <script>
+            (function (d) {
+                var config = {
+                        kitId: "bem8rwm",
+                        scriptTimeout: 3000,
+                        async: true,
+                    },
+                    h = d.documentElement,
+                    t = setTimeout(function () {
+                        h.className =
+                            h.className.replace(/\bwf-loading\b/g, "") +
+                            " wf-inactive";
+                    }, config.scriptTimeout),
+                    tk = d.createElement("script"),
+                    f = false,
+                    s = d.getElementsByTagName("script")[0],
+                    a;
+                h.className += " wf-loading";
+                tk.src = "https://use.typekit.net/" + config.kitId + ".js";
+                tk.async = true;
+                tk.onload = tk.onreadystatechange = function () {
+                    a = this.readyState;
+                    if (f || (a && a != "complete" && a != "loaded")) return;
+                    f = true;
+                    clearTimeout(t);
+                    try {
+                        Typekit.load(config);
+                    } catch (e) {}
+                };
+                s.parentNode.insertBefore(tk, s);
+            })(document);
+        </script>
+        <link rel="stylesheet" href="css/stlye.css" />
         <script src="js/script.js" defer></script>
     </head>
 
     <body>
+        <!-- 共通のサイド飾り -->
+        <div class="profile-side">
+            <span class="side-dot"></span>
+            <span class="side-small-dot"></span>
+            <div class="side-line">
+                <span class="side-text">Web & Graphic Design</span>
+            </div>
+        </div>
         <div class="pc-main-visual">
             <!-- PCヘッター -->
             <header class="pc-header">
@@ -29,21 +70,20 @@
                 <div class="hamburger">
                     <span></span>
                     <span></span>
-                    <span></span>
                 </div>
 
                 <nav class="sp-nav">
                     <ul>
-                        <li><a href="index.html">Top</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="works.html">Works</a></li>
+                        <li><a href="index.html">TOP</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="works.html">WORKS</a></li>
                     </ul>
                 </nav>
             </header>
 
             <!-- ヒーロー画像 -->
             <section class="hero">
-                <img src="img/top-hero.png" alt="ヒーロー画像" />
+                <img src="img/1top-hero.jpg" alt="ヒーロー画像" />
                 <p>PORTFOLIO</p>
             </section>
         </div>
@@ -54,12 +94,19 @@
                 <div class="profile-box">
                     <div class="profile-text">
                         <div class="profile-title">
-                            <h2>PROFILE</h2>
-                            <span>プロフィール</span>
+                            <h2>
+                                PROFILE<span class="small-font"
+                                    >プロフィール</span
+                                >
+                            </h2>
                         </div>
 
                         <div class="profile-content">
-                            <p>佐藤 夏実<span class="satonatsumi">Sato Natsumi</span></p>
+                            <p class="name">
+                                佐藤 夏実<span class="satonatsumi"
+                                    >Sato Natsumi</span
+                                >
+                            </p>
                             <p>
                                 札幌市在住。<br />
                                 これまで調剤薬局事務や図書館で働いていました。<br />
@@ -72,31 +119,18 @@
                     </div>
 
                     <div class="profile-image">
-                        <img src="img/top-profile.png" alt="プロフィール画像" />
-                    </div>
-                </div>
-
-                <div class="profile-side">
-                    <span class="side-dot"></span>
-                    <span class="side-small-dot"></span>
-                    <div class="side-line">
-                        <span class="side-text">Web & Graphic Design</span>
+                        <img
+                            src="img/1top-profile.jpg"
+                            alt="プロフィール画像"
+                        />
                     </div>
                 </div>
             </section>
 
             <!-- WORKS -->
             <section class="works">
-                <div class="works-decoration">
-                    <p>Web&GraphicDesign</p>
-                    <span class="decoration-line"></span>
-                    <span class="decoration-dot"></span>
-                    <span class="decoration-dot big"></span>
-                </div>
-
                 <div class="works-heading">
-                    <h2>Works</h2>
-                    <p>制作物</p>
+                    <h2>Works<span class="small-font">制作物</span></h2>
                     <div class="flex-category">
                         <ul>
                             <li><a href="#website">Website</a></li>
@@ -108,25 +142,31 @@
 
                 <!-- Website -->
                 <div class="works-category" id="website">
-                    <h3>WebSite</h3>
+                    <h3>
+                        <img
+                            class="title-icon"
+                            src="img/1x/circle-list.png"
+                            alt="飾り"
+                        />WebSite
+                    </h3>
 
                     <div class="website-flex">
                         <!-- カフェサイト -->
                         <div class="website-item">
                             <img
-                                src="img/top-cafesite.png"
+                                src="img/1top-cafesite.jpg"
                                 alt="カフェサイト"
                             />
-                            <a href="">架空のカフェサイト</a>
+                            <a href="cafesite.html">架空のカフェサイト</a>
                             <p>Designe / Cording</p>
                         </div>
                         <!-- ポートフォリオ -->
                         <div class="website-item">
                             <img
-                                src="img/top-portfolio.png"
+                                src="img/1top-portfolio.jpg"
                                 alt="ポートフォリオ"
                             />
-                            <a href="">ポートフォリオ</a>
+                            <a href="portfolio.html">ポートフォリオ</a>
                             <p>Designe / Cording</p>
                         </div>
                     </div>
@@ -134,32 +174,34 @@
 
                 <!-- Graphic -->
                 <div class="works-category" id="graphic">
-                    <h3>Graphic</h3>
+                    <h3>
+                        <img
+                            class="title-icon"
+                            src="img/1x/circle-list.png"
+                            alt="飾り"
+                        />Graphic
+                    </h3>
 
                     <div class="graphic-flex">
                         <!-- クリスマスセールの広告 -->
                         <div class="graphic-item">
                             <img
-                                src="img/top-christmas-sale.png"
+                                src="img/1top-christmas-sale.jpg"
                                 alt="クリスマスセール"
                             />
-                            <a href="">クリスマスセールの広告</a>
+                            <a href="christmassale.html"
+                                >クリスマスセールの広告</a
+                            >
                             <p>Graphic</p>
                         </div>
                         <!-- Coming soon．．． -->
                         <div class="graphic-item">
-                            <img
-                                src="img/top-christmas-sale.png"
-                                alt="クリスマスセール"
-                            />
+                            <img src="img/2x/comingsoon.png" alt="グレー" />
                             <a href="">Coming soon...</a>
                         </div>
                         <!-- Coming soon．．． -->
                         <div class="graphic-item">
-                            <img
-                                src="img/top-christmas-sale.png"
-                                alt="クリスマスセール"
-                            />
+                            <img src="img/2x/comingsoon.png" alt="グレー" />
                             <a href="">Coming soon...</a>
                         </div>
                     </div>
@@ -167,7 +209,13 @@
 
                 <!-- Retouch -->
                 <div class="works-category" id="retouch">
-                    <h3>Retouch</h3>
+                    <h3>
+                        <img
+                            class="title-icon"
+                            src="img/1x/circle-list.png"
+                            alt="飾り"
+                        />Retouch
+                    </h3>
 
                     <div class="retouch-flex">
                         <!-- クラゲ -->
@@ -175,16 +223,16 @@
                             <div class="before-after">
                                 <img
                                     class="before"
-                                    src="img/top-jellyfish-before.jpg"
+                                    src="img/1top-jellyfish-before.jpg"
                                     alt="加工前"
                                 />
                                 <img
                                     class="after"
-                                    src="img/top-jellyfish-after.png"
+                                    src="img/1top-jellyfish-after.jpg"
                                     alt="加工後"
                                 />
                             </div>
-                            <a href="">不要物の除去</a>
+                            <a href="Jellyfish.html">不要物の除去</a>
                             <p>Retouch</p>
                         </div>
 
@@ -193,16 +241,16 @@
                             <div class="before-after">
                                 <img
                                     class="before"
-                                    src="img/top-sly-before.jpg"
+                                    src="img/1top-sly-before.jpg"
                                     alt="加工前"
                                 />
                                 <img
                                     class="after"
-                                    src="img/top-sly-after.png"
+                                    src="img/1top-sly-after.jpg"
                                     alt="加工後"
                                 />
                             </div>
-                            <a href="">空の加工</a>
+                            <a href="sky.html">空の加工</a>
                             <p>Retouch</p>
                         </div>
                     </div>
@@ -213,7 +261,7 @@
         <footer>
             <div class="inner-footer">
                 <p>PORTFOLIO</p>
-                <p>© 2026 PORTFOLIO</p>
+                <p><small>&copy;2026 PORTFOLIO</small></p>
             </div>
         </footer>
     </body>
